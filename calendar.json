@@ -44,7 +44,7 @@
       "category": "meetup",
       "origin": "community",
       "host": "FAF Dojo",
-      "startsAt": "2026-12-09T19:00:00+00:00",
+      "startsAt": "2026-12-09T20:00:00+00:00",
       "links": [
         {
           "label": "Event on Discord",
@@ -55,7 +55,7 @@
           "url": "https://discord.com/invite/zkRdvhfmDC"
         }
       ],
-      "endsAt": "2026-12-09T21:59:00+00:00",
+      "endsAt": "2026-12-09T22:59:00+00:00",
       "recurrence": {
         "weekly": {
           "interval": 1
@@ -69,7 +69,7 @@
       "category": "meetup",
       "origin": "community",
       "host": "FAF Dojo",
-      "startsAt": "2026-12-10T19:00:00+00:00",
+      "startsAt": "2026-12-10T20:00:00+00:00",
       "links": [
         {
           "label": "Event on Discord",
@@ -80,7 +80,7 @@
           "url": "https://discord.com/invite/zkRdvhfmDC"
         }
       ],
-      "endsAt": "2026-12-10T21:59:00+00:00",
+      "endsAt": "2026-12-10T22:59:00+00:00",
       "recurrence": {
         "weekly": {
           "interval": 1
